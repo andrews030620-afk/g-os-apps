@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Offline-first Material 3 SMS client with multi-faceted history search and scheduled message management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

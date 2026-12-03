@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Relay</string>
+    <string name="search_placeholder">Search messages, contacts, numbers</string>
+    <string name="compose_fab">Compose</string>
+    <string name="nav_inbox">Messages</string>
+    <string name="nav_scheduled">Scheduled</string>
+    <string name="nav_archived">Archived</string>
+    <string name="nav_starred">Starred</string>
+    <string name="nav_settings">Settings</string>
+    <string name="setup_banner_title">Connect your device SMS</string>
+    <string name="setup_banner_body">Grant SMS permission to sync your local conversations and send texts directly from Relay.</string>
+    <string name="action_grant_permissions">Grant Access</string>
+    <string name="action_set_default_sms">Set Default SMS App</string>
+    <string name="empty_inbox_title">No conversations yet</string>
+    <string name="empty_inbox_subtitle">Start a new SMS message or adjust your active filters to see matching history.</string>
+    <string name="empty_search_title">No matching messages</string>
+    <string name="empty_search_subtitle">Try a different keyword, expand the date range, or switch category filters.</string>
+    <string name="empty_scheduled_title">No scheduled messages</string>
+    <string name="empty_scheduled_subtitle">Tap the clock icon inside any conversation composer to schedule an SMS for later.</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="action_send">Send</string>
+    <string name="action_schedule">Schedule message</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_send_now">Send now</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_date_filter">Filter by date range</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_quick_replies">Insert quick reply</string>
+    <string name="cd_schedule_sms">Schedule SMS</string>
+    <string name="cd_send_sms">Send SMS</string>
+    <string name="cd_call_contact">Dial contact</string>
+</resources>
